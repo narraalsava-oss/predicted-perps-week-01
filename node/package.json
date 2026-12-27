@@ -1,0 +1,1 @@
+{"description":"Multi-horizon momentum perps desk for predicted-perps-week-01 (Node 22 stdlib, zero dependencies)","engines":{"node":">=22.18"},"name":"tidebound-momentum-perps","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","dry":"DRY_RUN=1 ONCE=1 node bot.mjs"},"type":"module","version":"1.0.0"}
